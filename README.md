@@ -1,7 +1,7 @@
 # Oi, sou Angelina...
 ---
 
-### 🎶 Sobre mim 
+### 💜 Sobre mim 
 Olá! Meu nome é Angelina e sou estudante do curso técnico integrado em Informática no Instituto Federal do Ceará, atualmente no quarto semestre. Sempre busco aprender algo novo para aprimorar minhas habilidades e expandir meus conhecimentos no universo da tecnologia.
 
 Atualmente, estou focada no desenvolvimento com Java e HTML, além de explorar áreas desafiadoras como Administração de Servidores e Sistemas Embarcados, que ampliam meu conhecimento e me preparam para enfrentar problemas reais do mundo da tecnologia.
