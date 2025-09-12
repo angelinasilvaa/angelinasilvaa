@@ -1,18 +1,18 @@
-# Oi, sou Angelina...
+Oi, sou Angelina 💜
 ---
 
-### 💜 Sobre mim 
-Olá! Meu nome é Angelina e sou estudante do curso técnico integrado em Informática no Instituto Federal do Ceará, atualmente no quarto semestre. Sempre busco aprender algo novo para aprimorar minhas habilidades e expandir meus conhecimentos no universo da tecnologia.
+### ✨ Sobre mim  
+Sou estudante do curso técnico integrado em Informática no Instituto Federal do Ceará (4º semestre). Tenho paixão por tecnologia e estou sempre em busca de novos aprendizados para aprimorar minhas habilidades.  
 
-Atualmente, estou focada no desenvolvimento com Java e HTML, além de explorar áreas desafiadoras como Administração de Servidores e Sistemas Embarcados, que ampliam meu conhecimento e me preparam para enfrentar problemas reais do mundo da tecnologia.
+Atualmente, foco em **Java** e **HTML**, mas também exploro áreas desafiadoras como **Administração de Servidores** e **Sistemas Embarcados**, que me ajudam a ampliar meu conhecimento e encarar problemas reais do mundo da tecnologia.  
 
-Adoro ler livros, assistir séries de ficção científica e explorar temas de investigação criminal — assuntos que estimulam minha mente e me desafiam a olhar para problemas de diferentes ângulos.
+Além da programação, gosto de **ler livros**, **assistir ficção científica** e **explorar temas de investigação criminal**, que estimulam minha mente a pensar sob diferentes perspectivas.  
 
-Aqui no GitHub, gosto de registrar meus projetos, aprendizados e compartilhar minha jornada. Vamos juntos nessa aventura tecnológica! ✨
+Aqui no GitHub, compartilho meus projetos, estudos e minha jornada no universo da tecnologia 🚀  
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### 🛠️ Tecnologias e Ferramentas  
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 10px;">
   <img src="https://img.shields.io/badge/Java-9B59B6?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Python-8E44AD?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -21,4 +21,21 @@ Aqui no GitHub, gosto de registrar meus projetos, aprendizados e compartilhar mi
   <img src="https://img.shields.io/badge/VS%20Code-7D3C98?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Eclipse-6A1B9A?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse"/>
   <img src="https://img.shields.io/badge/MySQL-5E35B1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</div>
+
+---
+
+### 📊 Estatísticas do GitHub  
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=angelinasilvaa&show_icons=true&theme=dracula" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelinasilvaa&layout=compact&theme=dracula" height="180em" />
+</div>
+
+---
+
+### 🔥 Streaks  
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=angelinasilvaa&theme=dracula&hide_border=false" height="180em" />
 </div>
