@@ -1,4 +1,4 @@
-Oi, sou Angelina 💜
+# Oi, sou Angelina 💜
 ---
 
 ### ✨ Sobre mim  
@@ -21,21 +21,4 @@ Aqui no GitHub, compartilho meus projetos, estudos e minha jornada no universo d
   <img src="https://img.shields.io/badge/VS%20Code-7D3C98?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Eclipse-6A1B9A?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse"/>
   <img src="https://img.shields.io/badge/MySQL-5E35B1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</div>
-
----
-
-### 📊 Estatísticas do GitHub  
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=angelinasilvaa&show_icons=true&theme=dracula" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelinasilvaa&layout=compact&theme=dracula" height="180em" />
-</div>
-
----
-
-### 🔥 Streaks  
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=angelinasilvaa&theme=dracula&hide_border=false" height="180em" />
 </div>
